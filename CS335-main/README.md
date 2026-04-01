@@ -1,6 +1,6 @@
 # 🚀 Java 17 Compiler
 
-This repository contains the course project for CS335, implementing a Java 17 Compiler from scratch.
+This includes a complete implementation of java 17 compiler from scratch
 
 The compiler is developed in C++ using Flex and Bison for lexical and syntax analysis. It generates x86-64 assembly code and has been tested on Fedora 34 with GCC 12.2.1.
 
